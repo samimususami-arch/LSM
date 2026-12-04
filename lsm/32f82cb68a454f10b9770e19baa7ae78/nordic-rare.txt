@@ -1,0 +1,1 @@
+vless://05e85bf5-c1c2-4564-b2e7-e66258b9d16e@178.214.125.4:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY&security=reality&sid=6172ba9cffe9c22f&sni=7k2mx9qvwp.mail.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S12%20%C2%B7%20VL-PDWLACOE

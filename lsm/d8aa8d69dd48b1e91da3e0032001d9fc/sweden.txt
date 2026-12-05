@@ -1,1 +1,1 @@
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@85.117.240.159:443?encryption=none&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&security=reality&serviceName=5cf02f416c89&sid=4a77484861415543&sni=f1a8d9g.se5.h1clayd.shop&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-A76V%20%C2%B7%20S12%20%C2%B7%20VL-QB7KFVGF
+vless://0828e7d7-62df-4de9-a1e7-0589d404815b@88.216.129.132:443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=tn6z7hx.mintharbor.net&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-A76V%20%C2%B7%20S04%20%C2%B7%20VL-FT6VRSC4

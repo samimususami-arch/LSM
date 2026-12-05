@@ -1,1 +1,1 @@
-# LSM: currently no public verified nodes
+vless://0828e7d7-62df-4de9-a1e7-0589d404815b@88.216.129.132:443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=tn6z7hx.mintharbor.net&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S04%20%C2%B7%20VL-BYHJT5WL

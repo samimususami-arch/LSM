@@ -1,1 +1,1 @@
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?&security=tls&fp=chrome&sni=ws.holograms.media&type=ws&headerType=none&host=ws.holograms.media&path=%2Fws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S23%20%C2%B7%20VL-5O4DFXIS
+vless://5736571c-e517-4066-a8a6-fc3cd2adc0d0@selos1.white-aist.com:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=sRZGu1BrTQKg8pfCu9lcDr1R8PdWTs3bT5fxPUtxaxU&sni=selos1.white-aist.com#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S02%20%C2%B7%20VL-2NQXTT2V

@@ -1,1 +1,1 @@
-vless://5736571c-e517-4066-a8a6-fc3cd2adc0d0@selos1.white-aist.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=sRZGu1BrTQKg8pfCu9lcDr1R8PdWTs3bT5fxPUtxaxU&security=reality&sid=&sni=selos1.white-aist.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S02%20%C2%B7%20VL-2NQXTT2V
+vless://849b0eac-dbdb-42a5-9812-d6e8f8e142f7@74m6p37e.easyiran.org:8443?security=tls&alpn=http%2F1.1&host=74m6p37e.easyiran.org&fp=chrome&type=ws&sni=74m6p37e.easyiran.org#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S18%20%C2%B7%20VL-W4OW2HNI

@@ -1,1 +1,1 @@
-vless://849b0eac-dbdb-42a5-9812-d6e8f8e142f7@74m6p37e.easyiran.org:8443?security=tls&alpn=http%2F1.1&host=74m6p37e.easyiran.org&fp=chrome&type=ws&sni=74m6p37e.easyiran.org#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S18%20%C2%B7%20VL-W4OW2HNI
+vless://849b0eac-dbdb-42a5-9812-d6e8f8e142f7@74m6p37e.easyiran.org:8443?alpn=http/1.1&fp=chrome&host=74m6p37e.easyiran.org&security=tls&sni=74m6p37e.easyiran.org&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S18%20%C2%B7%20VL-W4OW2HNI

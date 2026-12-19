@@ -1,1 +1,1 @@
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-A76V%20%C2%B7%20S02%20%C2%B7%20VL-WROKCHFR
+vless://f4826dca-0f6a-4441-9a04-ec25b016eab5@31.76.81.157:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=sw3.abyssguard.online&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-A76V%20%C2%B7%20S11%20%C2%B7%20VL-M5RYWCGP

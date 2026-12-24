@@ -1,1 +1,1 @@
-vless://d811c445-9b21-40cc-9d35-41d2fd7c25c0@v2kingshop.cfd:443?mode=auto&path=/stream&security=tls&alpn=h2&encryption=none&insecure=0&host=v2kingshop.cfd&type=xhttp&allowInsecure=0&sni=v2kingshop.cfd#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S09%20%C2%B7%20VL-D7QQ7W2N
+trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?fp=chrome&security=tls&sni=e2295065d9dfa0c4.valfena.ir&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S02%20%C2%B7%20TR-KX4SMDSO

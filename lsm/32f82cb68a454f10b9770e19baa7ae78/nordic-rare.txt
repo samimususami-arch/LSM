@@ -1,1 +1,2 @@
-trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?fp=chrome&security=tls&sni=e2295065d9dfa0c4.valfena.ir&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S02%20%C2%B7%20TR-KX4SMDSO
+vless://bebdd83f-bcd8-45be-8aec-81fea9eb9f26@82.198.12.187:443?encryption=none&fp=firefox&host=gta6dlc.online&mode=packet-up&path=%2F932ae418a457%2F08306b8a&pbk=w4ZiG3DmgVrYACxQF1TM50DMNVlALm1lJm8-03-hiAM&security=reality&sid=4304d699c8dcbffa&sni=gta6dlc.online&type=xhttp#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S12%20%C2%B7%20VL-6R6NZPKE
+ss://chacha20-ietf-poly1305:fXUHsnzuJp4TRu6i25SkmYnYNpz2C1hT@45.15.155.221:1080#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20PC-FZYB%20%C2%B7%20S11%20%C2%B7%20SS-HW4SVQE4

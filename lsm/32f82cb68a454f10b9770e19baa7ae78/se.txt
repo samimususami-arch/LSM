@@ -1,1 +1,1 @@
-vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@se-video.lalibobi.online:443?flow=xtls-rprx-vision&fp=firefox&pbk=W8IUMiPdyrKVUcz4GPA6FHCOpZvYKcosQEC43nOXAic&security=reality&sid=6cd06c49787c4a35&sni=se-video.lalibobi.online&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S01%20%C2%B7%20VL-AGOWUTBY
+vless://109bf263-84ae-4383-a535-9aa3afc41fea@185.229.221.61:443?flow=xtls-rprx-vision&fp=firefox&security=tls&sni=app.mediarice.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S04%20%C2%B7%20VL-JQSWDN7B

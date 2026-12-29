@@ -1,1 +1,2 @@
+vless://63ec2a82-e47c-4782-a89e-9aca2baf17ef@188.114.97.6:443?path=/id-pusat&security=tls&encryption=none&insecure=0&host=quiz.int.vidio.com.ex33r.eu.cc&type=ws&allowInsecure=0&sni=quiz.int.vidio.com.ex33r.eu.cc#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20PC-FZYB%20%C2%B7%20S08%20%C2%B7%20VL-N5DYKYKT
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.198.18:19999#%F0%9F%87%B1%F0%9F%87%BA%20LU%20%C2%B7%20PC-FZYB%20%C2%B7%20S04%20%C2%B7%20SS-QN3J6HDB
